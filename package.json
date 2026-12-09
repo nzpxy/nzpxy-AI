@@ -1,0 +1,10 @@
+
+{
+  "name": "nzpxy-ai",
+  "version": "1.0.0",
+  "description": "The nzpxy AI assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
