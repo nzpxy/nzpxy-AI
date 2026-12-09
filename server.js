@@ -39,5 +39,5 @@ const server = http.createServer((req, res) => {
   res.writeHead(404);
   res.end("Not found");
 });
+server.listen(process.env.PORT || 3000, "0.0.0.0");
 
-server.listen(process.env.PORT || 3000);
