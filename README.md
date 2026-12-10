@@ -1,2 +1,2 @@
-# nzpxyy-AI
+# nepay AI
 My personal AI assistant project
