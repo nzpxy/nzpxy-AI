@@ -1,0 +1,11 @@
+
+{
+  "name": "nzpxy AI",
+  "short_name": "nzpxy AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080c16",
+  "theme_color": "#101727",
+  "description": "Your personal AI assistant.",
+  "icons": []
+}
